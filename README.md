@@ -1,1 +1,0 @@
-# avito-ds-bootcamp-26-27
