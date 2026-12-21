@@ -1,0 +1,1 @@
+Ссылка на посылку: https://disk.360.yandex.ru/d/cK3dpN7mqdYxjQ
